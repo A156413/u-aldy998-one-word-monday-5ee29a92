@@ -30,7 +30,6 @@ def main():
     word = validate(WORD)
     out_dir = os.path.dirname(OUTPUT_PATH)
     os.makedirs(out_dir, exist_ok=True)
-    os.chmod(out_dir, 0o755)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(word)
     os.chmod(OUTPUT_PATH, 0o644)
